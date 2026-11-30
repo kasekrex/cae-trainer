@@ -1,0 +1,191 @@
+<!doctype html><html lang="et"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#f4f2eb">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Stardipäevik</title>
+<style>
+:root{--paper:#f4f2eb;--white:#fffdf8;--ink:#202e29;--muted:#586760;--line:#dcded3;--green:#254639;--lime:#dfe8c2;--peach:#f2e0cb;--radius:22px;color-scheme:light}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:560px;margin:auto;padding:22px 18px 116px}h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.037em}h1{font:700 clamp(39px,10vw,61px)/.98 Georgia,serif;letter-spacing:-.045em;margin:8px 0 15px}h2{font-size:23px;line-height:1.18}h3{font-size:15px}p{color:var(--muted)}button,input,select{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #9d633e;outline-offset:3px}button{min-height:44px}button[disabled]{opacity:.5;cursor:not-allowed}input,select{width:100%;min-height:46px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--white);color:var(--ink)}input[type=file]{height:auto}label{display:block;font-size:14px;font-weight:650;margin-bottom:6px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:19px}.brand{font-weight:760;letter-spacing:-.028em}.brand i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#a1ae77;margin-right:8px}.local{font-size:12px;font-weight:650;color:var(--muted)}.hero{background:var(--green);color:var(--white);padding:26px 23px 24px;border-radius:28px;overflow:hidden;position:relative}.hero p,.hero .kicker{color:var(--lime)}.hero p{max-width:300px}.hero .art{position:absolute;right:13px;top:14px;width:89px;height:79px;opacity:.78}.kicker{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:780}.heading-row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}.card{background:var(--white);padding:20px;border:1px solid var(--line);border-radius:var(--radius);margin-top:14px}.card>p{margin-top:6px}.field{margin-top:15px}.row{display:flex;gap:9px;flex-wrap:wrap}.row>*{min-width:0}.seg{display:flex;gap:5px;padding:4px;border-radius:15px;background:#ebede3;margin-top:13px;width:100%}.seg button{flex:1;border:0;border-radius:11px;background:transparent;font-size:14px;padding:9px 6px}.seg button[aria-pressed=true]{background:var(--white);font-weight:720;box-shadow:0 1px 4px #1a2f2519}.chip{border:1px solid var(--line);border-radius:90px;background:var(--white);font-size:14px;padding:8px 12px}.chip[aria-pressed=true]{background:var(--lime);border-color:#b0c293;font-weight:710}.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.scale button{border:1px solid var(--line);border-radius:11px;background:var(--white);padding:8px}.scale button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}.ends{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:5px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.primary,.secondary,.link{border:0;border-radius:12px;padding:10px 14px;font-weight:690}.primary{background:var(--green);color:white}.primary.full{width:100%;margin-top:16px}.secondary{background:#ebede3}.link{background:transparent;text-decoration:underline;padding-left:3px}.hint{font-size:13px}.insight{background:var(--lime);border-color:#c5d2a7}.evening{background:var(--peach);border-color:#e7d5c3}.tag{border:1px solid var(--line);border-radius:99px;font-size:12px;padding:4px 8px;white-space:nowrap}.nav{position:fixed;bottom:0;left:0;right:0;background:#f4f2ebf7;border-top:1px solid var(--line);padding:8px 14px calc(8px + env(safe-area-inset-bottom));z-index:4}.nav>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;max-width:525px;margin:auto}.nav button{border:0;border-radius:13px;background:transparent;font-size:13px;font-weight:670;min-height:53px}.nav button[aria-current=page]{background:var(--lime)}.nav svg{display:block;margin:1px auto 2px;fill:none;stroke:currentColor;stroke-width:1.6;width:18px;height:18px}.toast{position:fixed;z-index:8;bottom:calc(84px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:9px 13px;border-radius:12px;font-size:13px;max-width:88vw;text-align:center;pointer-events:none}.bar{height:8px;background:#e9ebe1;border-radius:10px;overflow:hidden;margin:6px 0 11px}.bar span{display:block;height:100%;background:#61806b;border-radius:10px}.stat{display:flex;justify-content:space-between;gap:12px;font-size:14px}.line{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}.log{display:flex;justify-content:space-between;gap:10px;align-items:center}.log h3,.log p{overflow-wrap:anywhere}.log button{flex:0 0 auto}details{margin-top:16px}summary{font-weight:680;cursor:pointer}small{display:block;color:var(--muted)}.warning{border:1px solid #ac662f;background:#fff1da;border-radius:12px;padding:11px;margin:0 0 13px;color:#682e17}.delete{color:#852a27}.title-pad{padding:10px 3px}.empty{padding:12px 0}.notice{font-size:12px;margin-top:10px}.sleep-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}[hidden]{display:none!important}@media(min-width:700px){main{padding-top:33px}.nav{left:50%;right:auto;transform:translateX(-50%);width:560px;border:1px solid var(--line);border-bottom:0;border-radius:22px 22px 0 0}}@media(max-width:355px){main{padding-inline:12px}.card{padding:16px}.hero .art{width:55px}}
+.nut-totals,.nut-inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;margin:.75rem 0}.nut-totals>*{border-radius:12px;padding:.65rem .8rem;background:#f2f4e8;color:#173b2d}.nut-totals strong,.nut-totals small{display:block}.nut-totals small{margin-bottom:.2rem}#nut-day{width:auto;max-width:50%;font-size:1rem}.nav button{min-width:0}
+</style></head><body><main><header class="top"><span class="brand"><i></i>Stardipäevik</span><span class="local" id="mode">Kohalik prototüüp</span></header><p id="storage-warning" class="warning" hidden></p><div id="app"></div></main>
+<nav class="nav" aria-label="Vaated"><div>
+<button data-nav="today"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="4"/><path d="M10 1v3m0 12v3M1 10h3m12 0h3M4 4l2 2m8 8 2 2M4 16l2-2m8-8 2-2"/></svg>Täna</button>
+<button data-nav="nutrition"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 2v5a2.5 2.5 0 0 0 5 0V2m-2.5 0v16M15 18V2c-3 1-4 4-4 8h4"/></svg>Toitumine</button>
+<button data-nav="patterns"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 16h16M5 14V8m5 6V4m5 10v-4"/></svg>Mustrid</button>
+<button data-nav="journal"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="2" width="12" height="16" rx="2"/><path d="M7 7h6m-6 4h6"/></svg>Ajalugu</button>
+</div></nav><div id="toast" class="toast" role="status" hidden></div>
+<script>
+"use strict";
+const KEY="stardipaevik.v1", categories=["Uinak","Jalutuskäik","Scrollimine","Mängimine","Söömine","Trenn","Muu"], contextNames={school:"Pärast kooli",free:"Vaba päev"}, marks={"yes":"Jah","part":"Osaliselt","no":"Ei"};
+const $=q=>document.querySelector(q), app=$("#app"), safe=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,9);
+const dateKey=(d=new Date())=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");
+const today=()=>dateKey(), localized=(ts)=>new Intl.DateTimeFormat("et-EE",{dateStyle:"medium",timeStyle:"short"}).format(new Date(ts));
+const init=()=>({version:2,attempts:[],days:{},active:null,plan:"",demo:false,meals:[]});
+const newMeal=()=>({name:"",qty:"",unit:"g",kcal:"",protein:"",carbs:"",fat:"",barcode:""});
+let nutDay=today(), mealDraft=newMeal(), editingMeal="";
+const validQty=v=>Number.isFinite(v)&&v>0&&v<=100000, validNutrient=v=>v===null||(Number.isFinite(v)&&v>=0&&v<=10000);
+const validBarcode=v=>typeof v==="string"&&/^(?:\d{8}|\d{12,14})?$/.test(v);
+const fmt=n=>n.toLocaleString("et-EE",{maximumFractionDigits:1});
+let S=init(), view="today", filter="school", F={context:[0,6].includes(new Date().getDay())?"free":"school",activity:"",will:null,reward:"",task:""}, warning="", timer;
+const warn=m=>{warning=m;const e=$("#storage-warning");e.textContent=m;e.hidden=!m};
+try{const raw=localStorage.getItem(KEY);if(raw)S=validated(JSON.parse(raw));localStorage.setItem(KEY,JSON.stringify(S));}catch{warn("Selle brauseri salvestus pole saadaval või varasem fail ei ole loetav. Ekspordi oma märkmed Ajaloo vaatest enne sulgemist.");}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch{warn("Praegu ei õnnestu brauserisse salvestada. Tee Ajaloo vaatest varukoopia.");}}
+function toast(m){const t=$("#toast");t.textContent=m;t.hidden=false;clearTimeout(timer);timer=setTimeout(()=>{t.hidden=true},2800);}
+function validated(obj){
+ const str=(v,n=140)=>typeof v==="string"&&v.length<=n, time=v=>Number.isFinite(v)&&v>0&&v<8640000000000000, day=k=>typeof k==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(k), rate=v=>v===null||(Number.isInteger(v)&&v>=1&&v<=5);
+ const attempt=(x,active=false)=>x&&str(x.id,80)&&day(x.day)&&["school","free"].includes(x.context)&&str(x.task)&&categories.includes(x.activity)&&rate(x.will)&&["","soon","later","mixed"].includes(x.reward)&&time(x.recordedAt)&&(active?x.status==="pending":(["started","skipped"].includes(x.status)&&time(x.closedAt)&&x.closedAt>=x.recordedAt));
+ if(!obj||![1,2].includes(obj.version)||!Array.isArray(obj.attempts)||obj.attempts.length>10000||!obj.attempts.every(x=>attempt(x))||!(obj.active===null||attempt(obj.active,true))||!str(obj.plan)||typeof obj.demo!=="boolean"||!obj.days||Array.isArray(obj.days)||typeof obj.days!=="object")throw Error("Vigane varukoopia");
+ if(new Set(obj.attempts.map(x=>x.id)).size!==obj.attempts.length||obj.attempts.some(x=>x.id===obj.active?.id))throw Error("Duplikaadid");
+ for(const [k,x] of Object.entries(obj.days)){if(!day(k)||!x||!["","yes","part","no"].includes(x.good)||!["","yes","part","no"].includes(x.food)||!(x.hours===null||(typeof x.hours==="number"&&x.hours>=0&&x.hours<=24))||!rate(x.sleep)||!(x.alcohol===undefined||["","yes","no"].includes(x.alcohol)))throw Error("Vigane päev");}
+ const meals=obj.version===1?[]:obj.meals;
+ if(!Array.isArray(meals)||meals.length>5000||!meals.every(x=>x&&str(x.id,80)&&day(x.day)&&str(x.name,100)&&x.name.trim()&&validQty(x.qty)&&["g","ml"].includes(x.unit)&&validBarcode(x.barcode)&&Array.isArray(x.values)&&x.values.length===4&&x.values[0]!==null&&x.values.every(validNutrient))||new Set(meals.map(x=>x.id)).size!==meals.length)throw Error("Vigane toidulogi");
+ return {...obj,version:2,meals};
+}
+const blankDay=()=>({good:"",food:"",hours:null,sleep:null});
+function chips(options,sel,action){return options.map(([k,t])=>`<button class="chip" data-a="${action}" data-v="${safe(k)}" aria-pressed="${k===sel}">${safe(t)}</button>`).join("");}
+function scale(sel,action,a,b){return `<div class="scale" role="group" aria-label="${a} kuni ${b}">${[1,2,3,4,5].map(n=>`<button data-a="${action}" data-v="${n}" aria-pressed="${n===sel}" aria-label="${n} viiest">${n}</button>`).join("")}</div><div class="ends"><span>${a}</span><span>${b}</span></div>`;}
+function segment(sel,action){return `<div class="seg" role="group" aria-label="Päeva tüüp">${Object.entries(contextNames).map(([k,v])=>`<button data-a="${action}" data-v="${k}" aria-pressed="${k===sel}">${v}</button>`).join("")}</div>`;}
+const art=`<svg class="art" viewBox="0 0 90 80" aria-hidden="true"><path d="M6 72C21 72 29 67 36 57S44 34 58 32s20 1 27-20" stroke="#dfe8c2" stroke-width="1.5" fill="none"/><path d="M74 14l12-3-2 13" stroke="#dfe8c2" fill="none" stroke-width="1.5"/><circle cx="36" cy="57" r="2.5" fill="#dfe8c2"/><circle cx="58" cy="32" r="2.5" fill="#dfe8c2"/></svg>`;
+function nudge(){
+ if(S.active)return "Esimene samm on kirjas. Kui teed selle ära, märgi start.";
+ if(S.plan&&!F.task)return "Su järgmine samm on juba kirjas. Sa ei pea seda uuesti välja mõtlema.";
+ const list=S.attempts.filter(x=>x.context===F.context&&x.status==="started");const recent=list.at(-1);
+ return recent?`Viimati alustasid siin pärast tegevust „${recent.activity}“. Kas tahad täna sama proovida?`:"Sa ei pea kogu asja ära tegema. Pane kirja ainult esimene samm.";
+}
+function todayView(){const d=S.days[today()]??blankDay(), a=S.active;
+ const date=new Intl.DateTimeFormat("et-EE",{weekday:"long",day:"numeric",month:"long"}).format(new Date());
+ return `<section class="hero">${art}<div class="kicker">${safe(date)}</div><h1>Täna</h1><p>${safe(nudge())}</p></section>
+ <section class="card">${a?`<div class="heading-row"><h2>Kas alustasid?</h2><span class="tag">${contextNames[a.context]}</span></div><p><strong>${safe(a.task)}</strong></p><p class="hint">Märge kell ${safe(new Intl.DateTimeFormat("et-EE",{timeStyle:"short"}).format(a.recordedAt))} · ${safe(a.activity)} · tahe ${a.will}/5</p><div class="actions"><button class="primary" data-a="started">Alustasin</button><button class="secondary" data-a="skipped">Ei alustanud</button></div>`:
+ `<h2>Enne rasket asja</h2><p>Piisab ühest väikesest järgmisest sammust.</p>${segment(F.context,"context")}
+ <div class="field"><label for="task">Mida tahad alustada?</label><input id="task" maxlength="140" value="${safe(F.task)}" placeholder="${safe(S.plan||"Nt avan ajaloo materjali")}">${S.plan&&!F.task?`<button class="link" data-a="use-plan">Kasuta plaani: ${safe(S.plan)}</button>`:""}</div>
+ <div class="field"><label>Mida tegid enne?</label><div class="row">${chips(categories.map(x=>[x,x]),F.activity,"activity")}</div></div>
+ <div class="field"><label>Kui suur on alustamistahe?</label>${scale(F.will,"will","Üldse ei taha","Olen valmis")}</div>
+ <details ${F.reward?"open":""}><summary>Lisa, millal eelnev tegevus tundus premeeriv</summary><p class="hint">Sinu hinnang, mitte dopamiinimõõtmine.</p><div class="row field">${chips([["soon","Kohe"],["later","Hiljem"],["mixed","Mõlemad"]],F.reward,"reward")}</div></details>
+ <button class="primary full" data-a="save-check">Salvesta kiire märge</button>`}</section>
+ <section class="card"><details><summary>Lisa uni käsitsi</summary><div class="sleep-grid"><div><label for="hours">Tunde</label><input id="hours" type="number" min="0" max="24" step="0.1" inputmode="decimal" value="${d.hours??""}" placeholder="nt 7,5"></div><div><label for="sleep">Kvaliteet</label><select id="sleep"><option value="">Vali</option>${[1,2,3,4,5].map(n=>`<option value="${n}" ${d.sleep===n?"selected":""}>${n} / 5</option>`).join("")}</select></div></div><div class="actions"><button class="secondary" data-a="save-sleep">Salvesta uni</button></div><p class="notice">Apple Health ei ole selle prototüübiga ühendatud.</p></details></section>
+ <section class="card evening"><h2>Õhtune märge</h2><div class="field"><label>Kas päev läks sinu jaoks korda?</label><div class="row">${chips(Object.entries(marks),d.good,"good")}</div></div><div class="field"><label>Kas püsisid enda kalorieesmärgis? <small>Vabatahtlik. Ei mõjuta päeva hinnangut.</small></label><div class="row">${chips(Object.entries(marks),d.food,"food")}</div></div><div class="field"><label for="plan">Homme: üks väike esimene samm</label><input id="plan" maxlength="140" value="${safe(S.plan)}" placeholder="Nt avan ülesande ja loen juhise"><div class="actions"><button class="secondary" data-a="save-plan">Jäta meelde</button></div></div></section>`;
+}
+function metric(label,arr,showWill=false){const n=arr.length, k=arr.filter(x=>x.status==="started").length, rated=arr.filter(x=>x.will!==null), avg=rated.length?(rated.reduce((a,x)=>a+x.will,0)/rated.length).toLocaleString("et-EE",{maximumFractionDigits:1}):"";return `<div class="stat"><strong>${safe(label)}</strong><span>${k} / ${n}</span></div><div class="bar" aria-hidden="true"><span style="width:${n?Math.round(k/n*100):0}%"></span></div>${showWill&&avg?`<p class="hint" style="margin:-5px 0 13px">Keskmine alustamistahe: ${avg}/5 (${rated.length} märget)</p>`:""}`;}
+function patternsView(){
+ const entries=S.attempts.filter(x=>x.context===filter), counts=new Map();
+ for(const x of entries){const a=counts.get(x.activity)??[];a.push(x);counts.set(x.activity,a)}
+ const by=[...counts.entries()].sort((a,b)=>b[1].length-a[1].length);
+ const nap=entries.filter(x=>x.activity==="Uinak"), non=entries.filter(x=>x.activity!=="Uinak");
+ const withSleep=entries.filter(x=>S.days[x.day]?.sleep);
+ const cutoff=4, well=withSleep.filter(x=>S.days[x.day].sleep>=cutoff), poorer=withSleep.filter(x=>S.days[x.day].sleep<cutoff);
+ const allDays=Object.values(S.days), answered=allDays.filter(x=>x.good), good=answered.filter(x=>x.good==="yes").length, starts=entries.filter(x=>x.status==="started");
+ const compare=nap.length>=3&&non.length>=3;
+ return `<div class="title-pad"><h1>Mustrid</h1><p>Vaata, mis aitas sul alustada. See pole isiksusetest.</p></div>${segment(filter,"filter")}
+ <section class="card insight"><h2>Stardid</h2><p>${starts.length} alustatud ${entries.length} lõpetatud märkmest. Pooleli märge siia ei lähe.</p>
+ ${by.length?`<div class="line">${by.map(([x,arr])=>metric(x,arr,true)).join("")}</div><p class="hint">Väike valim annab idee järgmiseks katseks, mitte kindla järelduse.</p>`:`<p class="empty">Selles kontekstis pole veel märkmeid. Proovi täna üht päris starti või lülita Ajaloo alt näidisandmed sisse.</p>`}</section>
+ <section class="card"><h2>Uinak või muu tegevus?</h2><p>Võrdlus ainult valitud päevatüübis.</p>${compare?`<div class="line">${metric("Pärast uinakut",nap)}${metric("Pärast muud tegevust",non)}</div><p class="hint">Need päevad võivad erineda ka une ja ülesande poolest.</p>`:`<p class="hint empty">Võrdlus avaneb, kui mõlemas rühmas on vähemalt 3 lõpetatud märget. Praegu: uinak ${nap.length}, muu ${non.length}.</p>`}</section>
+ <section class="card"><h2>Uni ja start</h2>${well.length>=3&&poorer.length>=3?`<div class="line">${metric("Unekvaliteet 4–5",well)}${metric("Unekvaliteet 1–3",poorer)}</div><p class="hint">Mitu starti võib pärineda samast päevast; see pole põhjuslik seos.</p>`:`<p>Praegu on ${withSleep.length} alustamismärget koos sama päeva unehinnanguga. Võrdlus vajab vähemalt 3 märget kummaski unerühmas.</p>`}</section>
+ ${alcoholCard(entries)}
+ <section class="card"><h2>Korda läinud päevad</h2><p>${answered.length?`${good} / ${answered.length} hinnatud päevast märkisid „Jah“. Kõik päevatüübid koos.`:"Õhtused märked ilmuvad siia."}</p><p class="hint">See hinnang on kalorieesmärgist eraldi.</p></section>`;
+}
+function nutritionView(){
+ const rows=S.meals.filter(x=>x.day===nutDay).reverse(), totals=rows.reduce((out,x)=>out.map((v,i)=>v===null||x.values[i]===null?null:v+x.values[i]*x.qty/100),[0,0,0,0]);
+ const unit=mealDraft.unit==="ml"?"ml":"g", drink=S.days[nutDay]?.alcohol??"", names=["Energia","Valk","Süsivesikud","Rasv"], units=["kcal","g","g","g"];
+ const field=(k,label,extra="")=>`<div><label for="meal-${k}">${label}</label><input id="meal-${k}" data-meal="${k}" ${extra} value="${safe(mealDraft[k])}"></div>`;
+ const num='type="number" inputmode="decimal" min="0" step="any"';
+ return `<div class="title-pad"><h1>Toitumine</h1><p>Pane kirja söödud kogus. Toitumislogi on päeva hinnangust eraldi.</p></div>
+ <section class="card insight"><div class="heading-row"><h2>Päeva kokkuvõte</h2><input id="nut-day" type="date" max="${today()}" value="${nutDay}" aria-label="Logi kuupäev"></div>
+ ${rows.length?`<div class="nut-totals">${names.map((n,i)=>`<div><small>${n}</small><strong>${totals[i]===null?"—":fmt(totals[i])+" "+units[i]}</strong></div>`).join("")}</div><p class="hint">${rows.length} kirjet · ainult logitud toit${totals.includes(null)?" · — = mõne kirje väärtus puudub":""}</p>`:'<p class="hint empty">Sellel päeval pole veel toitu logitud.</p>'}</section>
+ <section class="card"><h2>Alkohol</h2><p>Kas tarbisid sellel kuupäeval alkoholi?</p>
+ <div class="row">${chips([["yes","Jah"],["no","Ei"],["","Märkimata"]],drink,"alcohol")}</div>
+ <p class="hint">„Mustrid” võrdleb järgmise päeva alustamistahet. Märkimata päevad ei lähe kummassegi rühma.</p></section>
+ <section class="card"><h2>${editingMeal?"Muuda kirjet":"Lisa toit"}</h2>
+ <details ${mealDraft.barcode?"open":""}><summary>Kasuta triipkoodi</summary><p class="hint">Sisesta pakendi kood. Varem sama koodiga salvestatud toode täidab andmed.</p>${field("barcode","Triipkood",'inputmode="numeric" maxlength="14"')}<div class="actions"><button class="secondary" data-a="find-product">Täida koodi järgi</button></div></details>
+ <div class="field">${field("name","Toidu nimi",'maxlength="100" placeholder="Nt kohupiim"')}</div>
+ <div class="sleep-grid">${field("qty","Söödud või joodud kogus",num+' placeholder="Nt 150"')}<div><label for="meal-unit">Ühik</label><select id="meal-unit" data-meal="unit"><option value="g" ${unit==="g"?"selected":""}>g</option><option value="ml" ${unit==="ml"?"selected":""}>ml</option></select></div></div>
+ <p class="hint">Sisesta pakendilt väärtused 100 ${unit} kohta. Makrod on vabatahtlikud.</p>
+ <div class="nut-inputs">${field("kcal","Energia (kcal)",num)}${field("protein","Valk (g)",num)}${field("carbs","Süsivesikud (g)",num)}${field("fat","Rasv (g)",num)}</div>
+ <div class="actions"><button class="primary" data-a="save-meal">Salvesta toit</button>${editingMeal?'<button class="secondary" data-a="cancel-meal">Loobu muudatustest</button>':""}</div></section>
+ <section class="card"><h2>Logitud toidud</h2>${rows.map(x=>`<div class="line"><div class="heading-row"><h3>${safe(x.name)}</h3><strong>${fmt(x.values[0]*x.qty/100)} kcal</strong></div><p class="hint">${fmt(x.qty)} ${safe(x.unit)}${x.barcode?" · "+safe(x.barcode):""}</p><div class="actions"><button class="link" data-a="edit-meal" data-v="${safe(x.id)}">Muuda</button><button class="link delete" data-a="delete-meal" data-v="${safe(x.id)}">Kustuta</button></div></div>`).join("")||'<p class="hint">Selle kuupäeva kirjed ilmuvad siia.</p>'}</section>`;
+}
+function previousDay(key){const [y,m,d]=key.split("-").map(Number), date=new Date(y,m-1,d,12);date.setDate(date.getDate()-1);return dateKey(date);}
+function alcoholGroups(entries){
+ const first=new Map();
+ for(const x of entries){if(!first.has(x.day)||x.recordedAt<first.get(x.day).recordedAt)first.set(x.day,x);}
+ const groups={yes:[],no:[]};
+ for(const x of first.values()){const v=S.days[previousDay(x.day)]?.alcohol;if(v==="yes"||v==="no")groups[v].push(x);}
+ return groups;
+}
+function alcoholCard(entries){
+ const {yes,no}=alcoholGroups(entries);
+ return `<section class="card"><h2>Alkohol ja järgmine päev</h2><p>Võrdlus valitud päevatüübis. Igast päevast loeb esimene lõpetatud alustamismärge.</p>
+ ${yes.length>=3&&no.length>=3?`<div class="line">${metric("Eelmisel päeval: jah",yes,true)}${metric("Eelmisel päeval: ei",no,true)}</div>`:`<p class="hint empty">Võrdluseks on vaja kummaski rühmas 3 päeva. Praegu: pärast tarvitamist ${yes.length}, pärast alkoholita päeva ${no.length}.</p>`}
+ <p class="hint">Kirje puudumine ei tähenda „ei”. Seos ei tõesta põhjust: näiteks uni, nädalapäev ja ülesanne võivad samuti rolli mängida.</p></section>`;
+}
+function fillMeal(x,edit=false){
+ editingMeal=edit?x.id:"";mealDraft={name:x.name,qty:edit?String(x.qty):mealDraft.qty,unit:x.unit,kcal:String(x.values[0]),protein:x.values[1]??"",carbs:x.values[2]??"",fat:x.values[3]??"",barcode:x.barcode};
+}
+function nutritionAction(a,v){
+ if(a==="find-product"){
+  const code=String(mealDraft.barcode).trim();if(!validBarcode(code)||!code){toast("Sisesta pakendilt 8, 12, 13 või 14 numbrit.");return;}
+  const x=[...S.meals].reverse().find(x=>x.barcode===code);
+  if(!x){toast("Seda koodi pole veel logis. Lisa pakendilt väärtused.");return;}
+  const id=editingMeal;fillMeal(x);editingMeal=id;render();toast("Toote väärtused on täidetud.");return;
+ }
+ if(a==="cancel-meal"){editingMeal="";mealDraft=newMeal();render();return;}
+ if(a==="edit-meal"){const x=S.meals.find(x=>x.id===v&&x.day===nutDay);if(x){fillMeal(x,true);render();$("#meal-name").focus();}return;}
+ if(a==="delete-meal"){if(!confirm("Kustutan selle toidukirje. Sobib?"))return;S.meals=S.meals.filter(x=>x.id!==v||x.day!==nutDay);if(editingMeal===v){editingMeal="";mealDraft=newMeal();}}
+ if(a==="alcohol"){const d=S.days[nutDay]??blankDay();d.alcohol=v;S.days[nutDay]=d;}
+ if(a==="save-meal"){
+  const d=mealDraft, qty=Number(d.qty), values=["kcal","protein","carbs","fat"].map(k=>String(d[k]).trim()===""?null:Number(d[k])), barcode=String(d.barcode).trim();
+  if(!d.name.trim()||!validQty(qty)||values[0]===null||!values.every(validNutrient)||!validBarcode(barcode)||document.querySelector(".nut-inputs input:invalid")||$("#meal-qty").validity.badInput){toast("Kontrolli nime, kogust, pakendi väärtusi ja triipkoodi.");return;}
+  if(!editingMeal&&S.meals.length>=5000){toast("Logi on täis. Ekspordi varukoopia enne vanade kirjete eemaldamist.");return;}
+  const entry={id:editingMeal||uid(),day:nutDay,name:d.name.trim(),qty,unit:d.unit,values,barcode};
+  if(editingMeal){S.meals=S.meals.map(x=>x.id===editingMeal?entry:x);}else S.meals.push(entry);
+  editingMeal="";mealDraft=newMeal();toast("Toit salvestatud.");
+ }
+ save();render();
+}
+
+function journalView(){const recent=[...S.attempts].sort((a,b)=>b.recordedAt-a.recordedAt);return `<div class="title-pad"><h1>Ajalugu</h1><p>Su märked ei lahku selle lehe kaudu brauserist.</p></div>
+ <section class="card"><h2>Varukoopia</h2><p class="hint">Kui brauseri andmed kustutatakse või avad äpi teise aadressi alt, saad märkmed failist taastada.</p><div class="actions"><button class="secondary" data-a="export">Ekspordi JSON</button><button class="secondary" data-a="pick">Impordi JSON</button><input type="file" id="import-file" accept=".json,application/json" hidden></div><div class="line"><button class="link" data-a="demo">${S.demo?"Eemalda näidisandmed":"Proovi näidisandmeid"}</button><p class="hint">${S.demo?"Näidisrežiimis tehtud märkmed kustuvad režiimist lahkudes.":"Saadaval ainult siis, kui päris märkmeid pole."}</p></div></section>
+ <section class="card"><h2>Alustamismärked</h2>${recent.length?recent.map(x=>`<div class="log line"><div><h3>${safe(x.task)}</h3><p class="hint">${safe(localized(x.recordedAt))} · ${safe(x.activity)} · tahe ${x.will}/5 · ${x.status==="started"?"Alustasid":"Ei alustanud"}</p>${x.status==="started"?`<small>Alustasid ${Math.max(0,Math.round((x.closedAt-x.recordedAt)/60000))} min pärast märget.</small>`:""}</div><button class="link delete" data-a="delete" data-v="${safe(x.id)}" aria-label="Kustuta märge">Kustuta</button></div>`).join(""):"<p>Siin on esialgu tühi.</p>"}</section>
+ <section class="card"><h2>Päevamärked</h2>${Object.entries(S.days).sort(([a],[b])=>b.localeCompare(a)).map(([k,d])=>`<div class="line"><h3>${safe(k)}</h3><p class="hint">Päev: ${marks[d.good]??"—"} · kalorieesmärk: ${marks[d.food]??"—"} · uni: ${d.hours===null?"—":d.hours+" h"}${d.sleep?" · "+d.sleep+"/5":""}</p></div>`).join("")||"<p>Siin on esialgu tühi.</p>"}</section>`;}
+function render(){app.innerHTML=view==="today"?todayView():view==="patterns"?patternsView():view==="nutrition"?nutritionView():journalView();$("#mode").textContent=S.demo?"Näidisandmed":"Kohalik prototüüp";document.querySelectorAll("[data-nav]").forEach(b=>b.dataset.nav===view?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));if(warning)warn(warning);}
+function demo(){
+ const state=init();state.demo=true;state.plan="Avan ühe kooliülesande ja loen juhise";
+ for(let i=0;i<12;i++){const dt=new Date();dt.setDate(dt.getDate()-i-1);dt.setHours(16,10,0,0);const day=dateKey(dt), ts=+dt;
+ const activity=i<6?"Uinak":i<9?"Scrollimine":"Jalutuskäik";const started=[0,1,2,4,7,9,10].includes(i);
+ state.attempts.push({id:uid(),day,recordedAt:ts,closedAt:ts+(started?7:50)*60000,context:"school",activity,task:["Avan õpiku","Alustan mustandit","Teen ühe ülesande"][i%3],will:2+i%4,reward:"",status:started?"started":"skipped"});
+ state.days[day]={hours:6.3+(i%5)*.4,sleep:i%2?3:4,good:started?"yes":"part",food:""};
+ }
+ for(let i=0;i<6;i++){const dt=new Date();dt.setDate(dt.getDate()-i-13);dt.setHours(9,30,0,0);const day=dateKey(dt), ts=+dt;const started=[0,1,2,4].includes(i);
+ state.attempts.push({id:uid(),day,recordedAt:ts,closedAt:ts+600000,context:"free",activity:i<3?"Jalutuskäik":"Scrollimine",task:"Avan projekti ja panen järgmise sammu kirja",will:i<3?4:2,reward:i<3?"later":"soon",status:started?"started":"skipped"});
+ state.days[day]={hours:7+(i%4)*.3,sleep:i%2===0?4:3,good:started?"yes":"part",food:""};
+ }
+ for(const [i,x] of state.attempts.filter(x=>x.context==="school").entries()){
+  const key=previousDay(x.day);(state.days[key]??=blankDay()).alcohol=i%3===0?"yes":i%3===1?"no":"";
+ }
+ state.meals.push({id:uid(),day:today(),name:"Näidis: kohupiim",qty:150,unit:"g",values:[120,12,9,4],barcode:""});
+ state.attempts.reverse();return state;
+}
+function useDay(k,v){const d=S.days[today()]??blankDay();d[k]=d[k]===v?"":v;S.days[today()]=d;}
+document.addEventListener("input",e=>{if(e.target.id==="task")F.task=e.target.value;
+ const key=e.target.dataset?.meal;if(key&&Object.hasOwn(mealDraft,key)){mealDraft[key]=e.target.value;if(key==="unit")render();}});
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.nav){view=b.dataset.nav;render();window.scrollTo(0,0);return;}
+ const a=b.dataset.a,v=b.dataset.v;if(!a)return;
+ if(["find-product","cancel-meal","edit-meal","delete-meal","alcohol","save-meal"].includes(a)){nutritionAction(a,v);return;}
+ if(["context","activity","reward","will"].includes(a)){F[a]=a==="will"?Number(v):a==="reward"&&F.reward===v?"":v;const open=app.querySelector("details")?.open;render();if(a==="reward"&&open)app.querySelector("details").open=true;return;}
+ if(a==="use-plan"){F.task=S.plan;render();$("#task").focus();return;}
+ if(a==="filter"){filter=v;render();return;}
+ if(a==="save-check"){if(!F.task.trim()||!F.activity||F.will===null){toast("Lisa esimene samm, tegevus ja alustamistahe.");return;} S.active={...F,task:F.task.trim(),id:uid(),day:today(),status:"pending",recordedAt:Date.now()};toast("Märge salvestatud.");}
+ if(a==="started"||a==="skipped"){if(!S.active)return;S.attempts.push({...S.active,status:a,closedAt:Date.now()});S.active=null;F={...F,task:"",activity:"",will:null,reward:""};toast(a==="started"?"Start kirjas.":"Märge kirjas.");}
+ if(a==="good"||a==="food"){useDay(a,v);b.setAttribute("aria-pressed",String(S.days[today()][a]===v));b.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(S.days[today()][a]===x.dataset.v)));save();toast("Õhtune märge salvestatud.");return;}
+ if(a==="save-plan"){S.plan=$("#plan").value.trim();save();toast("Järgmine samm on kirjas.");return;}
+ if(a==="save-sleep"){const h=$("#hours"), raw=h.value;if(!h.checkValidity()){toast("Sisesta unetunnid vahemikus 0 kuni 24.");return;}const d=S.days[today()]??blankDay();d.hours=raw===""?null:Number(raw);d.sleep=$("#sleep").value?Number($("#sleep").value):null;S.days[today()]=d;}
+ if(a==="demo"){if(S.demo){if(!confirm("Kustutan üksnes näidisrežiimi märkmed. Sobib?"))return;S=init();}else{if(S.active||S.attempts.length||Object.keys(S.days).length||S.meals.length||S.plan){toast("Näidisrežiim ei asenda sinu märkmeid.");return;}S=demo();} editingMeal="";mealDraft=newMeal();nutDay=today();}
+ if(a==="delete"){if(!confirm("Kustutan selle alustamismärke. Sobib?"))return;S.attempts=S.attempts.filter(x=>x.id!==v);}
+ if(a==="pick"){$("#import-file").click();return;}
+ if(a==="export"){const url=URL.createObjectURL(new Blob([JSON.stringify(S,null,2)],{type:"application/json"}));const el=document.createElement("a");el.href=url;el.download="stardipaevik-"+today()+".json";el.click();setTimeout(()=>URL.revokeObjectURL(url),2000);return;}
+ save();render();if(a==="save-sleep"){const all=app.querySelectorAll("details");all[all.length-1].open=true;toast("Uni salvestatud.");}
+});
+document.addEventListener("change",async e=>{if(e.target.id==="nut-day"){const v=e.target.value;if(/^\d{4}-\d{2}-\d{2}$/.test(v)&&v<=today()){nutDay=v;editingMeal="";mealDraft=newMeal();}render();return;}if(e.target.id!=="import-file")return;const f=e.target.files?.[0];if(!f)return;try{if(f.size>3e6)throw Error();const x=validated(JSON.parse(await f.text()));if(!confirm("Asendan selle brauseri märkmed varukoopia sisuga. Jätkan?")){e.target.value="";return;}S=x;editingMeal="";mealDraft=newMeal();save();render();toast("Varukoopia taastatud.");}catch{toast("See fail ei ole Stardipäeviku varukoopia.");e.target.value="";}});
+render();
+</script></body></html>
